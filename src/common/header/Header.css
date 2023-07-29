@@ -1,0 +1,30 @@
+.header{
+    background-color: purple;
+    padding: 11px;
+    height: 70px;
+    display: flexbox;
+    align-items: center;
+}
+.inOut{
+    display: inline-flex;
+    
+}
+.left{
+    display: inline-flex;
+    align-items: center;
+    padding-top:inherit;
+}
+#pic{
+    background-color: #ff7f7f;
+    height: 35px;
+    align-content: center;
+    
+}
+#title{
+    color: white;
+    padding-left: 11px;
+}
+.right{
+    padding-top:inherit;
+    float: right;
+}
